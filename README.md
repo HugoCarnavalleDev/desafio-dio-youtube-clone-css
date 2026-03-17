@@ -1,3 +1,5 @@
+🔗 **Site no ar:** [Acesse aqui](https://hugocarnavalledev.github.io/desafio-dio-youtube-clone-css/)
+
 # Clone da Página de Vídeo do YouTube
 
 Projeto desenvolvido como parte do desafio técnico da **DIO (Digital Innovation One)** para praticar conceitos fundamentais de HTML5 e CSS3.
@@ -34,3 +36,5 @@ O objetivo deste projeto foi replicar a interface de uma página de reprodução
 - **Interatividade:** Implementação de botões para ações comuns como "Inscrever-se", "Curtir" e "Compartilhar".
 - **Estilização de Estados:** Uso de seletores CSS como `:hover` para mudar a cor de fundo ou o cursor, indicando ao usuário que o elemento é clicável.
 - **Acessibilidade:** Inclusão de atributos como `aria-label` e `title` para que leitores de tela identifiquem a função de botões que possuem apenas ícones.
+
+✍️ Feito por [Hugo Carnavalle](https://github.com/hugocarnavalledev)
